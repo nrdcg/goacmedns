@@ -12,6 +12,8 @@ linters:
     - dupl
     - exhaustive
     - exhaustruct
+    - exhaustruct_v5
+    - gomodguard
     - lll
     - mnd
     - paralleltest
