@@ -51,4 +51,5 @@ linters:
           - cyclop
           - funlen
           - gochecknoglobals
+          - errchkjson
         path: (.*)_test.go
