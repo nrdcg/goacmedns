@@ -52,7 +52,7 @@ func NewFile(path string, mode os.FileMode) *File {
 func (f File) Save(_ context.Context) error {
 	serialized, err := json.Marshal(f.accounts)
 	if err != nil {
-		return fmt.Errorf("fFailed to marshal account: %w", err)
+		return fmt.Errorf("failed to marshal account: %w", err)
 	}
 
 	err = os.WriteFile(f.path, serialized, f.mode)
